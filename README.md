@@ -50,6 +50,7 @@ I'm building deeper automation experience with **Python, Playwright, pytest, Typ
 
 | Project | What it demonstrates |
 |:--|:--|
+| [**Handbrake · Solana vault QA**](projects/handbrake/README.md) | Hackathon case study, Dev3pack Global Hackathon Nov 2026. Threat model test strategy, 18 LiteSVM attack tests, smart contract audit, devnet deployment checks, exploratory web testing with a defect report and retest, and AI assistant safety evaluation. |
 | [**Manual QA → Automation**](https://github.com/OperaAxe/Manual---Automation-Portfolio) | Main QA portfolio: manual test planning, 30 DemoQA scenarios, a defect log, evidence notes, and a small local Playwright suite. |
 | [**Sauce Demo Shopify — E2E**](https://github.com/OperaAxe/saucedemo-playwright-automation) | Python browser tests for account entry points, catalogue and product pages, cart behaviour, responsive layouts, and the safe checkout boundary. |
 | [**OrangeHRM — Playwright Automation**](https://github.com/OperaAxe/orangehrm-playwright-automation) | Python and Playwright smoke tests for login, dashboard navigation, and employee-directory autocomplete/search, with GitHub Actions CI. |
